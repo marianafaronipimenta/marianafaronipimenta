@@ -2,7 +2,9 @@
 
 🌍 Brazilian student living in Italy  
 💻 Computer Science student  
-🚀 Learning Java, Web Development and Git  
+🚀 Learning Java, Web Development and Git
+⚛️ Interested in Quantum Computing and Quantum Telecommunications  
+🛰️ Member of SEDS UPO (Students for the Exploration and Development of Space) 
 📚 Always improving my coding skills step by step  
 
 ---
